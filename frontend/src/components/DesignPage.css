@@ -1,0 +1,242 @@
+/* General Body Style */
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  background-size: 400% 400%;
+  animation: gradientShift 10s ease infinite;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Animation for Background Gradient */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+  }
+  25% {
+    background-position: 50% 50%;
+    background: linear-gradient(135deg, #00b4d8, #0077b6);
+  }
+  50% {
+    background-position: 100% 50%;
+    background: linear-gradient(135deg, #b8c6db, #4d7597);
+  }
+  75% {
+    background-position: 50% 50%;
+    background: linear-gradient(135deg, #6a82fb, #fc5c7d);
+  }
+  100% {
+    background-position: 0% 50%;
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+  }
+}
+
+/* DesignPage Style */
+.DesignPage {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.3); /* Transparent background */
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 2s ease-in-out;
+  backdrop-filter: blur(10px);
+}
+
+/* Fade-in Effect */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h1 {
+  text-align: center;
+  color: #510827;
+  margin-bottom: 30px;
+  font-size: 2.5rem; /* Increased font size */
+  letter-spacing: 1px;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Input Fields */
+input[type="file"],
+input[type="text"],
+select {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #0c0c0c;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  font-size: 1.1rem; /* Increased font size */
+}
+
+/* Input Fields Hover Effect */
+input[type="file"]:hover,
+input[type="text"]:hover,
+select:hover {
+  background: rgba(255, 255, 255, 1);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Button Style */
+button {
+  width: 100%;
+  padding: 14px;
+  background-color: #021932;
+  color: white;
+  font-size: 1.2rem; /* Increased font size */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #35010c;
+  transform: translateY(-4px);
+}
+
+/* Result Section */
+.result {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: rgba(233, 245, 233, 0.9);
+  border: 1px solid #000000;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  animation: slideIn 1s ease-out;
+}
+
+/* Slide-in Effect for Result */
+@keyframes slideIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.result h2 {
+  color: #2c662d;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+}
+
+.result p {
+  margin: 8px 0;
+}
+
+/* Pop-up Image Animation */
+img {
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+/* Transparent Form Fields with Focus Effects */
+input[type="text"]:focus,
+select:focus {
+  border: 2px solid #007bff;
+  background-color: rgba(255, 255, 255, 1);
+  outline: none;
+}
+
+/* Hover effects for suggestions */
+h4 {
+  color: #333;
+  font-size: 1.2rem;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+h4:hover {
+  color: #007bff;
+  cursor: pointer;
+}
+
+/* Floating Effect on Image */
+img.preview-image {
+  width: 300px;
+  transition: transform 1s ease-in-out;
+}
+
+img.preview-image:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+.item-inputs {
+  margin-bottom: 20px;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.item-inputs h4 {
+  color: #333;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.item-inputs input {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 5px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.8);
+  transition: all 0.3s ease-in-out;
+  font-size: 16px;
+}
+
+.item-inputs input:focus {
+  border: 2px solid #007bff;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+
+/* Dropdown for Item Count */
+select {
+  width: 40%;
+  margin-left: 10px;
+  display: inline-block;
+}
+
+/* Smooth Transition for Buttons */
+button {
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Catchy Title */
+h1 {
+  text-align: center;
+  font-size: 2.5rem; /* Increased font size */
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Title Example: "Choose Your Theme" */

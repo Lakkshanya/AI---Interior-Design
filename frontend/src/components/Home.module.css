@@ -1,0 +1,145 @@
+.homePage {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #0b0b0b;
+  font-weight: bold;
+  background: linear-gradient(135deg, #370b00 , #b83c47);
+  background-size: 400% 400%;
+  animation: gradientShift 8s ease infinite, cameraClick 4s ease-in-out infinite;
+  border: 10px solid rgba(255, 255, 255, 0.2); /* Adds a subtle border around the body */
+  border-radius: 15px; /* Rounded corners for a soft effect */
+  padding: 10px; /* Small padding to ensure the border doesn't touch the content directly */
+  box-sizing: border-box; /* Ensures border is included in total width/height */
+}
+
+.homeContainer {
+  text-align: center;
+  padding: 60px 20px;
+  animation: fadeIn 2s ease-in-out;
+  border: 5px solid rgba(255, 255, 255, 0.15); /* Subtle border for home container */
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.15); /* Adding light shadow to make it pop */
+  margin: 20px auto; /* Ensures content is centered */
+  max-width: 1100px; /* Limits the width of the container */
+}
+
+/* Title style */
+.homeTitle {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  background: linear-gradient(to right, #1f1c2c, #000000);
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Optional: Adds shadow to the text */
+}
+
+/* Image styling */
+.homeImage {
+  width: 20%;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(72, 71, 71, 0.1);
+  margin-bottom: 30px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Description styling */
+.homeDescription {
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  line-height: 1.8;
+  color: #0c0c0c;
+}
+
+/* Glow button container styling */
+.glowButton {
+  margin-top: 40px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Glow button styling */
+.glowButton {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 14px 28px;
+  font-size: 1rem;
+  border-radius: 50px;
+  color: #070606;
+  font-weight: bold;
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 6px 20px rgba(0, 242, 255, 0.25); /* Slightly stronger shadow */
+  border: 2px solid rgba(0, 242, 255, 0.3); /* Adding a border to the button */
+}
+
+.glowButton:hover {
+  background: rgba(0, 242, 255, 0.3);
+  transform: translateY(-3px); /* Lift effect on hover */
+  box-shadow: 0 15px 30px rgba(0, 242, 255, 0.5);
+  animation: pulse 0.5s infinite alternate; /* Add pulse on hover */
+}
+
+/* Background gradient animation */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+    background: linear-gradient(135deg, #030043, #01757b);
+  }
+  25% {
+    background-position: 50% 50%;
+    background: linear-gradient(135deg, #120128, #ab98c9);
+  }
+  50% {
+    background-position: 100% 50%;
+    background: linear-gradient(135deg, #fbc2eb, #161220);
+  }
+  75% {
+    background-position: 50% 50%;
+    background: linear-gradient(135deg, #ff9a8b, hsl(25, 100%, 14%));
+  }
+  100% {
+    background-position: 0% 50%;
+    background: linear-gradient(135deg, #0a2b03, #b8c507);
+  }
+}
+
+/* Simulated camera flash every 4 seconds */
+@keyframes cameraClick {
+  0%, 97%, 100% {
+    filter: brightness(1);
+  }
+  98% {
+    filter: brightness(3); /* flash */
+  }
+  99% {
+    filter: brightness(1);
+  }
+}
+
+/* Additional animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
